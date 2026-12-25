@@ -1,13 +1,13 @@
 // @description Stereo microphone at up to 510 kbps, with optional raw audio
-// @version 1.0.0
-// @author yvq & fy5
+// @version 1.1.0
+// @author 9at
 // @platform windows-x86_64
 // @min-sunbird 2026.12.08
 // @permissions native
 // @restart
 
-const LIBRARY = "@URL@";
-const SHA256 = "@SHA256@";
+const LIBRARY = "https://raw.githubusercontent.com/9at00/phoenix-stereo/2048cf413743b04a534383e55528fa1e43069335/sunbird/phoenix-stereo.dll";
+const SHA256 = "e0bde899468514986b61262195aa90dc4f632af046cbb6e9f3fcada676e58ebb";
 
 let library;
 
